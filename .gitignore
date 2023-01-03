@@ -2,7 +2,8 @@ __pycache__/*
 .env
 *.session
 extra/*
-.vscode/*
 parsigenv/*
-.vscode/*
 prod.env.sample
+env/*
+venv/*
+.gitignore
